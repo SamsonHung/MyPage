@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>仕紳西服｜訂製您的專屬風格</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body { font-family: "Microsoft JhengHei", Arial, sans-serif; background-color: #f7f5f0; color: #333; line-height: 1.7; }
+        header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(25,25,25,.95); box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+        nav { max-width: 1200px; height: 70px; margin: auto; padding: 0 30px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { color: #d6b36a; font-size: 24px; font-weight: bold; letter-spacing: 3px; }
+        .nav-links { display: flex; list-style: none; gap: 35px; }
+        .nav-links a { color: #fff; text-decoration: none; font-size: 15px; transition: .3s; }
+        .nav-links a:hover { color: #d6b36a; }
+        .hero { height: 100vh; background: linear-gradient(rgba(0,0,0,.62),rgba(0,0,0,.50)), url("https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1800&q=85"); background-size: cover; background-position: center; display: flex; justify-content: center; align-items: center; text-align: center; color: white; padding: 20px; }
+        .hero-content { max-width: 800px; }
+        .hero h1 { font-size: 56px; letter-spacing: 6px; margin-bottom: 20px; }
+        .hero p { font-size: 20px; margin-bottom: 35px; color: #eee; }
+        .hero button { border: none; padding: 14px 34px; background: #c7a45a; color: #fff; font-size: 16px; cursor: pointer; transition: .3s; }
+        .hero button:hover { background: #ad8940; transform: translateY(-2px); }
+        section { padding: 90px 30px; }
+        .container { max-width: 1150px; margin: auto; }
+        .section-title { text-align: center; margin-bottom: 55px; }
+        .section-title h2 { font-size: 34px; letter-spacing: 3px; margin-bottom: 10px; }
+        .section-title p { color: #777; }
+        .gold-line { width: 60px; height: 3px; background: #c7a45a; margin: 15px auto; }
+        .about { background: white; }
+        .about-content { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-image img { width: 100%; height: 450px; object-fit: cover; }
+        .about-text h3 { font-size: 28px; margin-bottom: 20px; }
+        .about-text p { color: #666; margin-bottom: 18px; }
+        .services { background: #f7f5f0; }
+        .service-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 25px; }
+        .service-card { background: white; padding: 45px 30px; text-align: center; box-shadow: 0 4px 14px rgba(0,0,0,.06); transition: .3s; }
+        .service-card:hover { transform: translateY(-7px); box-shadow: 0 10px 22px rgba(0,0,0,.12); }
+        .service-icon { font-size: 45px; margin-bottom: 20px; }
+        .service-card h3 { margin-bottom: 15px; font-size: 21px; }
+        .service-card p { color: #777; font-size: 15px; }
+        .process { background: #222; color: white; }
+        .process .section-title p { color: #bbb; }
+        .process-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 25px; }
+        .process-item { text-align: center; padding: 25px; }
+        .process-number { width: 60px; height: 60px; margin: 0 auto 20px; border: 2px solid #c7a45a; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #d6b36a; font-size: 24px; }
+        .process-item h3 { margin-bottom: 12px; }
+        .process-item p { color: #bbb; font-size: 14px; }
+        .contact { background: white; }
+        .contact-wrapper { max-width: 700px; margin: auto; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 7px; font-weight: bold; }
+        .form-group input, .form-group textarea, .form-group select { width: 100%; padding: 13px; border: 1px solid #ccc; outline: none; font-size: 15px; transition: .2s; }
+        .form-group input:focus, .form-group textarea:focus, .form-group select:focus { border-color: #c7a45a; }
+        textarea { height: 120px; resize: vertical; }
+        .submit-button { width: 100%; border: none; padding: 15px; background: #222; color: white; font-size: 16px; cursor: pointer; transition: .3s; }
+        .submit-button:hover { background: #c7a45a; }
+        #message { margin-top: 15px; text-align: center; color: #527a3e; font-weight: bold; }
+        footer { background: #171717; color: #aaa; text-align: center; padding: 35px 20px; }
+        footer strong { color: #d6b36a; }
+        @media (max-width: 800px) {
+            .nav-links { gap: 15px; }
+            .nav-links li:nth-child(2), .nav-links li:nth-child(3) { display: none; }
+            .hero h1 { font-size: 38px; }
+            .hero p { font-size: 17px; }
+            .about-content { grid-template-columns: 1fr; }
+            .service-grid { grid-template-columns: 1fr; }
+            .process-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 500px) {
+            nav { padding: 0 18px; }
+            .logo { font-size: 20px; }
+            .hero h1 { font-size: 30px; }
+            .process-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <nav>
+        <div class="logo">仕紳西服</div>
+        <ul class="nav-links">
+            <li><a href="#home">首頁</a></li>
+            <li><a href="#about">關於我們</a></li>
+            <li><a href="#services">訂製服務</a></li>
+            <li><a href="#process">訂製流程</a></li>
+            <li><a href="#contact">預約量身</a></li>
+        </ul>
+    </nav>
+</header>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>仕紳西服</h1>
+        <p>為您量身打造，不只是西裝，<br>更是屬於您的風格。</p>
+        <button onclick="goToContact()">預約量身</button>
+    </div>
+</section>
+<section class="about" id="about">
+    <div class="container">
+        <div class="section-title">
+            <h2>關於我們</h2>
+            <div class="gold-line"></div>
+            <p>傳統工藝 × 現代剪裁</p>
+        </div>
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1555069519-127aadedf1ee?auto=format&fit=crop&w=1200&q=85" alt="西服訂製">
+            </div>
+            <div class="about-text">
+                <h3>一套真正適合您的西服</h3>
+                <p>仕紳西服專注於男士手工訂製西裝，從布料挑選、量身、版型設計到最後試穿，每一個步驟都由專業師傅細心完成。</p>
+                <p>我們相信，一套好的西裝不只是穿著，更能呈現一個人的個性、專業與自信。</p>
+                <p>無論是商務西裝、結婚禮服或正式場合，我們都能依照您的需求打造合適的款式。</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="services" id="services">
+    <div class="container">
+        <div class="section-title">
+            <h2>訂製服務</h2>
+            <div class="gold-line"></div>
+            <p>依照不同場合，打造專屬風格</p>
+        </div>
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-icon">🤵</div>
+                <h3>商務西裝</h3>
+                <p>適合上班、會議及正式商務場合，展現專業與穩重形象。</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">💍</div>
+                <h3>婚禮西裝</h3>
+                <p>為人生重要時刻打造專屬禮服，從剪裁到細節展現個人風格。</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">✂️</div>
+                <h3>修改服務</h3>
+                <p>提供西裝尺寸修改與版型調整，讓現有服裝更加合身。</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="process" id="process">
+    <div class="container">
+        <div class="section-title">
+            <h2>訂製流程</h2>
+            <div class="gold-line"></div>
+            <p>四個步驟完成您的專屬西裝</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-item"><div class="process-number">1</div><h3>需求諮詢</h3><p>了解穿著場合、風格及預算。</p></div>
+            <div class="process-item"><div class="process-number">2</div><h3>布料挑選</h3><p>選擇適合的材質、顏色與紋理。</p></div>
+            <div class="process-item"><div class="process-number">3</div><h3>專業量身</h3><p>精準測量身形，建立個人版型。</p></div>
+            <div class="process-item"><div class="process-number">4</div><h3>試穿交件</h3><p>完成試穿與細節調整，確保最佳合身度。</p></div>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="section-title">
+            <h2>預約量身</h2>
+            <div class="gold-line"></div>
+            <p>留下資料，我們將與您聯絡</p>
+        </div>
+        <div class="contact-wrapper">
+            <form id="bookingForm">
+                <div class="form-group"><label>姓名</label><input type="text" id="name" placeholder="請輸入姓名" required></div>
+                <div class="form-group"><label>電話</label><input type="tel" id="phone" placeholder="例如：0912-345-678" required></div>
+                <div class="form-group">
+                    <label>訂製需求</label>
+                    <select id="service">
+                        <option>商務西裝</option>
+                        <option>婚禮西裝</option>
+                        <option>襯衫訂製</option>
+                        <option>西裝修改</option>
+                        <option>其他</option>
+                    </select>
+                </div>
+                <div class="form-group"><label>備註</label><textarea id="note" placeholder="可輸入預計使用日期或其他需求"></textarea></div>
+                <button type="submit" class="submit-button">送出預約</button>
+                <div id="message"></div>
+            </form>
+        </div>
+    </div>
+</section>
+<footer>
+    <p><strong>仕紳西服</strong></p>
+    <p>台北市中山區○○路100號 ｜ 02-1234-5678</p>
+    <p>© 2026 SHISHEN TAILOR. All Rights Reserved.</p>
+</footer>
+<script>
+    function goToContact() {
+        document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    }
+
+    document.getElementById("bookingForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+        const name = document.getElementById("name").value;
+        const service = document.getElementById("service").value;
+        document.getElementById("message").innerHTML =
+            "✓ " + name + " 您好，已收到您的「" + service + "」預約需求！";
+        this.reset();
+    });
+</script>
+</body>
+</html>
